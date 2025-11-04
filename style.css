@@ -1,0 +1,46 @@
+.clock {
+    width: 300px;
+    height: 300px;
+    border: 5px solid #333;
+    border-radius: 50%;
+    position: relative;
+    margin: 100px auto;
+}
+
+.hour-hand, .minute-hand, .second-hand {
+    position: absolute;
+    background: #333;
+    transform-origin: bottom;
+}
+
+.hour-hand {
+    width: 6px;
+    height: 80px;
+    top: 70px;
+    left: 147px;
+}
+
+.minute-hand {
+    width: 4px;
+    height: 120px;
+    top: 30px;
+    left: 148px;
+}
+
+.second-hand {
+    width: 2px;
+    height: 140px;
+    top: 10px;
+    left: 149px;
+    background: red;
+}
+
+.center-dot {
+    width: 10px;
+    height: 10px;
+    background: #333;
+    border-radius: 50%;
+    position: absolute;
+    top: 145px;
+    left: 145px;
+}
